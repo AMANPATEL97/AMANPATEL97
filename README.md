@@ -47,7 +47,6 @@ Building scalable, responsive, and user-friendly web applications with modern te
 <p align="left">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
 </p>
-
 ---
 
 # 📂 Featured Projects
