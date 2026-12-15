@@ -31,7 +31,6 @@ Building scalable, responsive, and user-friendly web applications with modern te
 <img src="https://skillicons.dev/icons?i=angular,react,typescript,javascript,html,css,bootstrap,tailwind" />
 </p>
 
-
 ## ⚙️ Backend
 
 <p align="left">
